@@ -43,6 +43,7 @@ $pending = $conn->query("SELECT * FROM tblUser WHERE user_status = 'pending'");
                 <a href="listings.php">Listings</a>
                 <a href="orders.php">Orders</a>
                 <a href="reports.php">Reports</a>
+                <a href="messages.php">Messages</a>
             </div>
         </nav>
     </header>

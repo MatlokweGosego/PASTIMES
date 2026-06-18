@@ -31,6 +31,7 @@ $orders = $conn->query("SELECT o.*, u.full_name as buyer_name
                 <a href="listings.php">Listings</a>
                 <a href="orders.php">Orders</a>
                 <a href="reports.php">Reports</a>
+                <a href="messages.php">Messages</a>
             </div>
         </nav>
     </header>

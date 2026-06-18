@@ -1,0 +1,269 @@
+SELF-REFLECTIVE REPORTS - SECTION 2
+=====================================
+Module: Application Development (Final PoE)
+Font: Calibri | Size: 11 | Line Spacing: 1.5
+=============================================
+
+
+========================================================
+REFLECTION 1: Gosego Katlego Matlokwe | ST10437390
+========================================================
+
+INTRODUCTION
+------------
+A Portfolio of Evidence (PoE) is a structured collection of work that demonstrates a student's
+learning journey, skills, and competencies throughout a module or course. It serves as proof
+that the student has engaged meaningfully with the subject matter and has applied theoretical
+knowledge in a practical setting. In the context of our Application Development module, the
+PoE required us to design, build, and document a fully functional web-based application called
+Pastimes — a second-hand branded clothing platform. The PoE pushed me to think beyond just
+writing code; it required planning, collaboration, research, and reflection. Understanding
+what a PoE represents helped me approach each section with purpose. It was not simply about
+completing tasks but about demonstrating growth, documenting decisions, and showing that I
+understood why certain choices were made during the development process. This report reflects
+honestly on my personal experience throughout the project.
+
+
+ROLE IN THE TEAM
+----------------
+My primary contribution to the team was focused on the back-end development and database
+architecture. I took ownership of designing the database schema, creating the tblProduct,
+tblUser, tblOrder, tblCartItem, tblMessage, tblOrderItem, and tblAddress tables, and ensuring
+all foreign key relationships were correctly established. I wrote the loadClothingStore.php
+setup script that initialised the entire database with sample data, which was critical for
+testing. I also developed the seller-facing functionality, including the sell.php listing
+form, the my-listings.php page, and the seller dashboard. On the admin side, I built the
+initial version of admin listings approval and the user management panel.
+
+As a team, we divided responsibilities based on our individual strengths. My teammate focused
+more on the front-end design, the shopping experience, and the cart and checkout flow, while
+I concentrated on the data layer and admin functionality. We communicated regularly through
+WhatsApp and met in person during lab sessions to review progress and merge our work.
+
+Conflict was minimal, but there were moments of disagreement, particularly around how the
+admin panel should be structured and whether certain features were in scope for the prototype
+versus the final submission. I handled these situations by referring back to the project
+requirements document and suggesting we prioritise what was explicitly required before adding
+extras. This approach helped us stay focused and avoid scope creep. I believe open
+communication and a willingness to compromise were key to maintaining a productive team
+dynamic.
+
+
+RESEARCH, TECHNOLOGY, AND THE PRESENTATION OF INFORMATION
+----------------------------------------------------------
+Situation 1: Designing the Database Schema
+
+One of the first major tasks I faced was designing a relational database that could support
+all the application's features — user accounts, product listings, shopping carts, orders,
+and messaging. I had not previously built a database of this complexity, so I researched
+database normalisation principles, specifically first, second, and third normal form (1NF,
+2NF, 3NF). I consulted resources on W3Schools and GeeksForGeeks to understand how to
+eliminate data redundancy and structure foreign key relationships correctly. I also looked
+at examples of e-commerce database schemas online to understand how platforms like
+second-hand marketplaces typically model their data. This research directly shaped the
+final structure of our ClothingStore database.
+
+Situation 2: Implementing Secure Password Handling
+
+When building the user registration and login system, I needed to ensure passwords were
+stored securely. I researched PHP's password_hash() and password_verify() functions, and
+read through the official PHP documentation to understand the PASSWORD_DEFAULT algorithm
+and why MD5 or plain text storage would be insecure. I also read about session management
+best practices — such as using session_start() correctly, regenerating session IDs after
+login, and validating session variables on protected pages. This research ensured that our
+authentication system followed acceptable security standards for a student project.
+
+
+PERSONAL STRENGTHS AND WEAKNESSES
+----------------------------------
+Tasks I Did Well:
+
+1. Database Design — I am proud of how cleanly the database schema was structured. All
+   tables have appropriate primary and foreign keys, and the relationships between users,
+   products, orders, and messages work correctly.
+
+2. Back-End Logic — Writing the PHP logic for seller listings, admin approvals, and order
+   processing came naturally to me. I was able to write clean, functional code that handled
+   edge cases like empty results and invalid product IDs.
+
+3. Admin Panel Development — Building the admin listings and user management pages with full
+   CRUD (create, read, update, delete) functionality was one of my stronger contributions.
+
+4. Problem Solving — Whenever a query did not return expected results or a page broke due to
+   a missing session variable, I was methodical in debugging and finding the root cause.
+
+5. Documentation — I took care to write clear comments in the code and contributed to the
+   project documentation, including the database export file.
+
+Five Strengths I Identified:
+- Logical thinking and structured problem solving
+- Strong understanding of relational databases and SQL
+- Ability to research independently and apply findings quickly
+- Attention to detail when writing and testing queries
+- Reliability in meeting deadlines and completing assigned tasks
+
+Tasks I Did Not Do Well:
+
+1. Front-End Styling — CSS and visual design are not my strongest areas. While the pages
+   functioned correctly, I often produced layouts that were plain or misaligned, and I relied
+   on my teammate to improve the visual appearance.
+
+2. Time Management in Early Stages — In the beginning of the project, I underestimated how
+   long the database setup would take and fell slightly behind on the initial prototype
+   submission deadline.
+
+Why I Did Not Perform Well:
+For styling, I lacked practice with CSS and had not invested enough time learning it outside
+of class. For time management, I did not break the work into small enough milestones early on.
+
+How I Can Improve:
+I plan to complete a short CSS and UI design course to strengthen my front-end skills. For
+time management, I will use a task board (such as Trello) in future projects to track
+progress against deadlines more effectively.
+
+
+CONCLUSION
+----------
+Working on the Pastimes PoE was a valuable and challenging experience. As a group, we
+successfully built a fully functional web application that covers all the required features —
+from customer shopping and cart management to seller listings and admin controls. The process
+taught me that building a real application requires far more than just writing code; it demands
+planning, communication, research, and the ability to adapt when things do not go as expected.
+I am proud of what we produced together, and the skills I developed during this project —
+especially in database design and back-end development — will stay with me long after this
+module ends.
+
+
+========================================================
+REFLECTION 2: Onneile Malebogo Shuping | ST10437390
+========================================================
+
+INTRODUCTION
+------------
+A Portfolio of Evidence, commonly referred to as a PoE, is a comprehensive record of a
+student's academic work and practical achievements over the duration of a course or module.
+It is designed to show not just the final product but the entire process — the planning,
+the research, the challenges faced, and the lessons learned. For our Application Development
+module, the PoE centred around the development of Pastimes, a web-based platform for buying
+and selling second-hand branded clothing. Understanding the purpose of a PoE from the start
+shaped how I approached my contributions to the project. I treated each task not merely as
+something to complete but as an opportunity to learn and to produce work that reflected
+genuine understanding. This reflective report documents my personal experience, the role I
+played within the team, the research I conducted, and an honest assessment of my strengths
+and areas for growth.
+
+
+ROLE IN THE TEAM
+----------------
+My primary contribution to the team was focused on the front-end development, the user
+shopping experience, and the cart and checkout system. I was responsible for designing and
+building the index.php homepage — including the hero section, category cards, and the
+Featured Items section. I developed the shop pages (products.php, product.php), the shopping
+cart (cart.php), checkout (checkout.php), and order confirmation (confirmation.php) pages.
+I also worked on the user-facing pages including the dashboard, profile, and order history,
+and I was responsible for the overall styling of the website using style.css.
+
+While my teammate handled the database structure and admin back-end, I ensured that the
+pages users interact with were visually appealing, easy to navigate, and functionally correct.
+I also contributed to the messaging system on the user side — the messages, compose, and
+conversation pages.
+
+Our team dynamic was collaborative and respectful. We divided work clearly so there was
+minimal overlap, but we regularly reviewed each other's work to ensure consistency. When I
+had questions about how a database query worked or why a page was not pulling data correctly,
+my teammate would explain it patiently. I believe this mutual support is what made our
+collaboration successful.
+
+In terms of handling conflict, there was one instance where we disagreed on the visual
+direction of the website. I wanted a more modern, colourful design while my teammate
+preferred keeping it minimal. We resolved this by agreeing on a clean but structured design
+that maintained professionalism while still being visually engaging. Compromise and listening
+to each other's reasoning made the resolution straightforward.
+
+
+RESEARCH, TECHNOLOGY, AND THE PRESENTATION OF INFORMATION
+----------------------------------------------------------
+Situation 1: Building a Responsive Product Grid
+
+When designing the shop and homepage product layouts, I needed the product cards to display
+neatly across different screen sizes. I had limited experience with CSS Grid and Flexbox, so
+I researched both layout systems using the MDN Web Docs and CSS-Tricks. I studied examples
+of product card layouts from e-commerce websites and practised building grid systems with
+different column configurations. I eventually settled on a CSS Grid layout using
+grid-template-columns with repeat() and a fixed card width, which gave the products a clean,
+organised appearance. This research directly improved the visual quality of the shop pages.
+
+Situation 2: Implementing the Shopping Cart and Session Handling
+
+Building the shopping cart required me to understand how PHP sessions work across multiple
+pages — specifically how to store cart data tied to a logged-in user and how to update or
+remove items without losing other session data. I researched PHP session management through
+the official PHP documentation and several tutorials on building shopping carts from scratch.
+I also researched how to use MySQLi queries to update cart item quantities and delete
+individual rows safely. Understanding the difference between GET and POST requests was
+particularly important here, as removing an item used a GET parameter while updating
+quantities used a POST form submission.
+
+
+PERSONAL STRENGTHS AND WEAKNESSES
+----------------------------------
+Tasks I Did Well:
+
+1. Front-End Design — I put significant effort into making the website look professional and
+   easy to navigate. The homepage, shop pages, and product cards received positive feedback
+   during our group review sessions.
+
+2. Cart and Checkout Flow — The shopping cart, checkout process, and order confirmation page
+   work seamlessly together. Customers can update quantities, remove items, proceed to
+   checkout, and continue shopping — all as required.
+
+3. User Experience — I thought carefully about how a real customer would use the site and
+   made navigation intuitive, with clear buttons, consistent styling, and helpful links
+   throughout.
+
+4. CSS Styling — I developed and maintained the shared style.css file that was used across
+   the entire project, ensuring a consistent visual identity on every page.
+
+5. Attention to User Feedback — I made sure that success messages and error messages were
+   displayed clearly so users always knew what was happening after submitting a form.
+
+Five Strengths I Identified:
+- Creative thinking and visual design sensibility
+- Ability to translate requirements into user-friendly interfaces
+- Strong attention to detail in layout and presentation
+- Good understanding of the customer journey through a web application
+- Persistence in testing and fixing visual bugs across pages
+
+Tasks I Did Not Do Well:
+
+1. Back-End Logic and Complex Queries — Writing complex SQL joins and PHP logic for things
+   like the admin dashboard statistics and the messaging system was challenging for me. I
+   sometimes relied on my teammate to write or fix the query logic.
+
+2. Database Understanding — While I could use the database through PHP, I did not always
+   fully understand why certain queries were structured the way they were, which made
+   debugging harder when something went wrong.
+
+Why I Did Not Perform Well:
+My academic background coming into this module was stronger on the design and presentation
+side than on the programming logic side. I had not practised SQL extensively, and when
+queries involved multiple JOIN statements or subqueries, I found them difficult to construct
+independently.
+
+How I Can Improve:
+I plan to work through SQL practice exercises on platforms like SQLZoo and HackerRank to
+build my query-writing confidence. I will also spend more time reading through PHP
+documentation and studying real-world examples of back-end logic so that I can become a
+more well-rounded developer.
+
+
+CONCLUSION
+----------
+The Pastimes PoE was one of the most demanding but rewarding projects I have worked on as
+a student. Collaborating with my teammate allowed me to contribute meaningfully to the
+project while also learning from someone whose strengths complemented my own. Together we
+built a complete, functional application that met all the required features for the final
+submission. The experience reinforced how important both technical skills and soft skills —
+like communication, time management, and adaptability — are in a team development environment.
+I leave this project with greater confidence in my front-end development abilities and a
+clear understanding of the areas I need to continue developing as I grow as a developer.

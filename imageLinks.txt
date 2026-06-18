@@ -1,0 +1,33 @@
+# Product Image Links - Pastimes Clothing Store
+# Format: product_id|brand|category|image_url
+
+1|Nike Air Max|men|https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400
+2|Zara Wool Blazer|women|https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400
+3|Levi's 501 Jeans|men|https://images.unsplash.com/photo-1542272604-787c3835535d?w=400
+4|Gucci Bag|accessories|https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400
+5|H&M Summer Dress|women|https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400
+6|Adidas Ultraboost|men|https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400
+7|Michael Kors Handbag|women|https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400
+8|Ray-Ban Sunglasses|accessories|https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400
+9|Calvin Klein Jeans|men|https://images.unsplash.com/photo-1555689502-c4b22d76c56f?w=400
+10|Nike Sneakers|women|https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400
+11|Louis Vuitton Belt|designer|https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400
+12|Forever 21 Floral Top|women|https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400
+13|Polo Ralph Lauren Shirt|men|https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=400
+14|Fossil Leather Wallet|accessories|https://images.unsplash.com/photo-1627123424574-724758594e93?w=400
+15|Tommy Hilfiger Jeans|men|https://images.unsplash.com/photo-1604176354204-9268737828e4?w=400
+16|Victoria's Secret Pajama|women|https://images.unsplash.com/photo-1617952236317-0bd127407984?w=400
+17|Prada Shoes|designer|https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400
+18|Under Armour Hoodie|men|https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=400
+19|Mango Blazer|women|https://images.unsplash.com/photo-1594938298603-c8148c4b4d8a?w=400
+20|Swatch Watch|accessories|https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400
+21|Jack & Jones Casual Shirt|men|https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400
+22|Bershka Denim Jacket|women|https://images.unsplash.com/photo-1551537482-f2075a1d41f2?w=400
+23|Versace Shirt|designer|https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400
+24|New Balance 574|men|https://images.unsplash.com/photo-1539185441755-769473a23570?w=400
+25|Cotton On Basic Tee|women|https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400
+26|Casio Watch|accessories|https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=400
+27|Wrangler Jeans|men|https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400
+28|PrettyLittleThing Dress|women|https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400
+29|Balenciaga Sneakers|designer|https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=400
+30|Hugo Boss Suit Jacket|men|https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400

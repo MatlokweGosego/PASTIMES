@@ -1,0 +1,5 @@
+John Doe|john.doe@example.com|$2y$10$26ef52e7563626a66cea7f4b4085c124|pending|customer
+Jane Smith|jane.smith@example.com|$2y$10$26ef52e7563626a66cea7f4b4085c124|verified|seller
+Michael Brown|michael.brown@example.com|$2y$10$26ef52e7563626a66cea7f4b4085c124|verified|customer
+Sarah Wilson|sarah.wilson@example.com|$2y$10$26ef52e7563626a66cea7f4b4085c124|pending|seller
+David Lee|david.lee@example.com|$2y$10$26ef52e7563626a66cea7f4b4085c124|verified|customer

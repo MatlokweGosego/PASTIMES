@@ -1,0 +1,85 @@
+PASTIMES - NEW FEATURES DOCUMENTATION
+======================================
+Date: 2026
+Version: Final Submission
+
+
+1. PRODUCT IMAGE SUPPORT (index.php, seller/sell.php, shop/product.php)
+------------------------------------------------------------------------
+- Sellers can now provide an image URL when listing a clothing item for sale.
+- The image is stored in the database under the 'image_path' column in tblProduct.
+- Product images are displayed on:
+    * The homepage Featured Items section (index.php)
+    * The product detail page (shop/product.php)
+    * The admin listings table (admin/listings.php)
+- The system supports both full URLs (e.g. https://example.com/image.jpg)
+  and local filenames stored in the uploads/ folder.
+- If no image is provided, a fallback placeholder is shown instead.
+
+
+2. ADMIN: ADD, EDIT & DELETE CLOTHING ITEMS (admin/listings.php)
+-----------------------------------------------------------------
+- Previously, the admin could only approve or reject pending product listings.
+- The admin can now:
+    * ADD a new product directly from the admin panel using a toggle form.
+      Fields: Seller, Category, Brand, Size, Condition, Price, Image URL,
+              Description, and Status.
+    * EDIT any existing product by clicking the Edit button next to it.
+      The form pre-fills all current values for easy updating.
+    * DELETE any product permanently from the database.
+    * APPROVE or REJECT pending seller submissions as before.
+- All products (not just pending ones) are now visible in the admin table
+  with colour-coded status badges (green = approved, orange = pending,
+  red = rejected/sold).
+
+
+3. ADMIN: ADD, EDIT & DELETE USER ACCOUNTS (admin/users.php)
+-------------------------------------------------------------
+- Previously, the admin could only delete users.
+- The admin can now:
+    * ADD a new user account using a toggle form.
+      Fields: Full Name, Email, Username, Password, Role, and Status.
+      Passwords are securely hashed using PHP's password_hash().
+    * EDIT any existing user account by clicking the Edit button.
+      The form pre-fills Name, Email, Username, Role, and Status.
+      (Password is not changed during edit to avoid accidental resets.)
+    * DELETE a user account with a confirmation prompt.
+    * MESSAGE a user directly from the users table via a Message button
+      that links to the admin messaging page.
+- Status badges are colour-coded: green = verified, orange = pending,
+  red = suspended.
+
+
+4. ADMIN MESSAGING SYSTEM (admin/messages.php)
+----------------------------------------------
+- A brand new messaging page has been created exclusively for the admin.
+- The admin can:
+    * Send a new message to any seller or buyer using the compose form
+      at the top of the page.
+    * View a list of all ongoing conversations in a sidebar panel.
+    * Open any conversation to view the full chat history.
+    * Reply to messages directly from within the conversation view.
+- Unread message counts are displayed next to each conversation.
+- The admin messages page is accessible from the navigation bar on all
+  admin pages under the "Messages" link.
+- Messages sent by the admin appear in the recipient's inbox
+  (messages/messages.php) just like messages from other users.
+
+NOTE: Admin messaging requires that admin@pastimes.com exists as a record
+in tblUser. If it does not exist, run the following SQL in phpMyAdmin:
+
+    INSERT INTO tblUser (full_name, email, username, password_hash, user_role, user_status)
+    VALUES ('Admin', 'admin@pastimes.com', 'admin', 'N/A', 'customer', 'verified');
+
+
+SUMMARY OF FILES CHANGED OR CREATED
+=====================================
+- index.php                  : Added image display in Featured Items section
+- seller/sell.php            : Added Image URL field to sell form
+- shop/product.php           : Added image display on product detail page
+- admin/listings.php         : Added add, edit, delete product functionality
+- admin/users.php            : Added add, edit, delete, message user functionality
+- admin/messages.php         : NEW - Full admin messaging interface
+- admin/index.php            : Added Messages link to nav
+- admin/orders.php           : Added Messages link to nav
+- admin/verify.php           : Added Messages link to nav
